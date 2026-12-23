@@ -7,3 +7,4 @@ Hand-off folder for Pinterest pin images.
 - **Keep `pins/1228/`** until Feb 1, 2027: served straight from this repo to four scheduled bundle test pins (Dec 28-31, 2026).
 - **Keep `pins/1221p/`** until Feb 1, 2027: served straight from this repo to the speakeasy party pins (from Dec 21, 2026).
 - pins/1221tp: The Grand Tour phone trip planner pins, keep until Feb 1 2027 (scheduled pins point here)
+- pins/1223v: video pins (magazine, planner, newspaper, tickets, invitations). Uploaded to PinBridge; safe to remove after Mar 1, 2027.
