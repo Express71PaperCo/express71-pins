@@ -11,3 +11,4 @@ Hand-off folder for Pinterest pin images.
 - **Dec 22 update: keep pins/1218, pins/1221p, pins/1221bp and pins/1221tp until Mar 10, 2027.** Some of their pins moved to Feb 25 - Mar 3 to make room for video pins. This overrides the earlier dates above.
 - **Keep `pins/1224/*.jpg` until Mar 1, 2027**: nine still pins served straight from this repo (Jan 4 - 19). The .mp4 files are uploaded to PinBridge and safe to remove after Mar 1.
 - `pins/covers/`: cover images for the video pins. Keep until Mar 1, 2027.
+- **Keep `pins/1223w/` until Mar 1, 2027**: four wedding pins (save the date, invitation set) served straight from this repo (Jan 1 - 24).
