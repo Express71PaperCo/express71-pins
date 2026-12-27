@@ -12,3 +12,4 @@ Hand-off folder for Pinterest pin images.
 - **Keep `pins/1224/*.jpg` until Mar 1, 2027**: nine still pins served straight from this repo (Jan 4 - 19). The .mp4 files are uploaded to PinBridge and safe to remove after Mar 1.
 - `pins/covers/`: cover images for the video pins. Keep until Mar 1, 2027.
 - **Keep `pins/1223w/` until Mar 1, 2027**: four wedding pins (save the date, invitation set) served straight from this repo (Jan 1 - 24).
+- `etsy/<listing>/main-20261227.jpg`: new main photos for the five advertised listings, live Dec 27, 2026. The previous main photo is `01.jpg` in the same folder; keep both so a switch back is easy.
