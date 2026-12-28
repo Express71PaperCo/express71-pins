@@ -14,3 +14,4 @@ Hand-off folder for Pinterest pin images.
 - **Keep `pins/1223w/` until Mar 1, 2027**: four wedding pins (save the date, invitation set) served straight from this repo (Jan 1 - 24).
 - `etsy/<listing>/main-20261227.jpg`: new main photos for the five advertised listings, live Dec 27, 2026. The previous main photo is `01.jpg` in the same folder; keep both so a switch back is easy.
 - `pins/0113/`: tall images for the Jan 13 to 23 still pins. Keep until Mar 1, 2027.
+- **Keep `pins/1228t/` and `pins/covers/thanks-*.jpg` until Apr 1, 2027**: wedding thank you card pins, videos and the Instagram/Facebook picture.
