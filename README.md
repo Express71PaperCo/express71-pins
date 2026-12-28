@@ -17,3 +17,4 @@ Hand-off folder for Pinterest pin images.
 - **Keep `pins/1228t/` and `pins/covers/thanks-*.jpg` until Apr 1, 2027**: wedding thank you card pins, videos and the Instagram/Facebook picture.
 - **Keep `pins/evelyn/` until Mar 1, 2027**: Where Is Evelyn? find-it videos and covers for Instagram and Facebook.
 - `assets/sound/`: Express 71 signature jingle, clarinet lead (3.7 s opening, 2.4 s closing tag). Original tune, FluidR3 instrument sounds (MIT license). Keep.
+- `assets/find-it/`: the page and script that draw the Where Is Evelyn? videos. Keep.
